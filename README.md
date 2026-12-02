@@ -138,7 +138,7 @@ python -m unittest discover -s tests
 | Aadhya Pandillapally | [@aadhyapa](https://github.com/aadhyapa) | Corpus analysis, quote-fidelity checker, pipeline integration |
 | Mokshil Shah | [@Mokshil28](https://github.com/Mokshil28) | Citation extractor, extraction evaluation, accuracy analysis |
 | Erionila Mane | [@erionila-mane](https://github.com/erionila-mane) | Citation classification and reporting logic |
-| Brant Bueno | [@bfajardo1105](https://github.com/bfajardo1105) | Benchmark exploration and analysis |
+| Brant Bueno | [@bfajardo1105](https://github.com/bfajardo1105) | Benchmark exploration and analysis; red-team probes and failure analysis |
 | Zahel Nasari | [@zn2211](https://github.com/zn2211) | Evaluation handoff and improvement-report work |
 
 ## Known limitations and next steps
